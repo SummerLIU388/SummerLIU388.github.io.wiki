@@ -1,4 +1,4 @@
-# Business Background
+## # Business Background
 
 GE works to build, cure, move and power the world. Made up of ten major divisions, GE engineers world-class industrial products and services. One of the largest divisions is GE Power, a tier-one business that generated $30B of revenue in 2015.
 
@@ -8,7 +8,7 @@ Today, GE technology delivers 1/3 of the world’s electricity and each day we a
 
 GE Power offers a diverse range of products through their sub-businesses: Gas Power Systems, Steam Power Systems, Nuclear, Water/Distributed Power, and Power Services. Through close customer collaboration, Power Services is dedicated to providing service solutions for the products we sell (e.g. gas/steam turbines). We deliver tailored solutions across total plant assets and their operational lifetime to help customers achieve productive business outcomes. Power Services has capabilities and expertise to service and support 90+ original equipment manufacturer (OEM) brands in 150+ countries. By keeping customers at the center of everything we do, our team helps them identify new revenue opportunities, lower operating costs and implement flexible technologies.
 
-Predix Background
+## Predix Background
 
 GE Digital offers a complete portfolio of products, solutions and services that help leading industrial enterprises drive digital transformation. At the heart of this portfolio is Predix – the platform for the Industrial Internet. Purpose-built for industry, it empowers organizations to develop, deploy, and operate industrial apps—driving outcomes such as reduced unplanned downtime, improved asset output, and greater operational efficiency. Decades of experience in industries from power generation to manufacturing to healthcare have enabled GE to create a platform that meets the unique needs of industry.
 
@@ -23,7 +23,7 @@ At a high level, the primary components of Predix are:
 Predix Machine: Predix Machine is the software layer responsible for communicating with the industrial asset and the Predix Cloud, as well as running local applications, like edge analytics. This component can be installed on gateways, industrial controllers and sensors.
 Predix Services: Predix provides industrial services that developers can use to build, test, and run Industrial Internet applications. It also provides a microservices marketplace where developers can publish their own services as well as consume services from third parties. Operational Services enables application developers to manage the lifecycle and commercialization of their applications.
 Predix Cloud: The Predix Cloud is a global secure cloud infrastructure that is optimized for industrial workloads and meeting regulatory needs.
-Case Background
+## Case Background
 
 Combined Cycle Power Plant is a typical solution offered by GE Power. Normally, it combines with 4 systems: gas cycle system, steam cycle system, electric system, control system. Key assets include gas turbine, steam turbine and generator. Preventative maintenance and efficiency optimization are two typical operations in power plant daily work.
 
